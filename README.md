@@ -15,7 +15,8 @@ Prometheus -> Alertmanager -> SRE Triage Agent (FastAPI)
 
 | Firing Alert (AI Root-Cause Analysis) | Resolved Alert (Zero-Token Fast Path) |
 | :---: | :---: |
-| ![Firing Alert](docs/images/firing-alert.jpg) | ![Resolved Alert](docs/images/resolved-alert.jpg) |
+| ![Firing Alert](docs/images/image01.jpg) | ![Resolved Alert](docs/images/image02.jpg) |
+
 
 
 
