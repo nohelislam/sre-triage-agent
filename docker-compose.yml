@@ -1,0 +1,17 @@
+services:
+  sre-triage-agent:
+    build: .
+    container_name: sre-triage-agent
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    networks:
+      - observability-stack_default
+    restart: unless-stopped
+
+networks:
+  observability-stack_default:
+    external: true
+
+
