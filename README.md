@@ -11,6 +11,14 @@ Prometheus -> Alertmanager -> SRE Triage Agent (FastAPI)
                                  `-- Posts Rich Embed runbook to Discord
 ```
 
+## Sample Output (Discord Rich Embeds)
+
+| Firing Alert (AI Root-Cause Analysis) | Resolved Alert (Zero-Token Fast Path) |
+| :---: | :---: |
+| ![Firing Alert](docs/images/firing-alert.jpg) | ![Resolved Alert](docs/images/resolved-alert.jpg) |
+
+
+
 ## Key Features
 
 - **End-to-end Alert Lifecycle:** Enriches `firing` alerts with LLM root-cause analysis and skips LLM calls on `resolved` alerts to save tokens.
